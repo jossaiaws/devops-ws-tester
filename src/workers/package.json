@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "notificationWorker.js",
   "dependencies": {
-    "@aws-sdk/client-sqs": "^3.400.0"
+    "@aws-sdk/client-sqs": "^3.600.0",
+    "@aws-sdk/client-ssm": "^3.600.0"
   }
 }
